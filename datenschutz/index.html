@@ -25,22 +25,39 @@
   <p><a href="/">Rifaq Noor</a></p>
   <h1>Datenschutz</h1>
   <h2>Kurz gesagt</h2>
-  <p>Rifaq Noor braucht kein Konto, zeigt keine Werbung und verwendet keine Analyse- oder Tracking-Dienste. Verantwortlich ist Mohamed Ali Hussein, Daimlerstraße 10, 79585 Steinen, Deutschland.</p>
+  <p>Rifaq Noor braucht kein Konto, zeigt keine Werbung und verwendet keine Analyse- oder Tracking-Dienste. Es werden keine Daten verkauft oder für Werbung genutzt. Verantwortlich ist Mohamed Ali Hussein, Daimlerstraße 10, 79585 Steinen, Deutschland. Kontakt: <a href="mailto:rifaqnoor@proton.me">rifaqnoor@proton.me</a></p>
   <h2>Was auf deinem Gerät bleibt</h2>
   <ul>
-    <li>Lesestand, Lesezeichen, Hörstelle, Tasbih, Einstellungen und Khatmas, die du nicht online stellst.</li>
-    <li>Dein Standort, für Gebetszeiten und Qibla. Ortsname und Ortssuche ermittelt das Betriebssystem (Apple bzw. Google).</li>
+    <li>Lesestand, Lesezeichen, Hörstände, Tasbih, Qada-Plan, Einstellungen und Khatmas, die du nicht online stellst.</li>
+    <li>Inhalte, die du für die Nutzung ohne Internet speicherst (Quran-Texte, Übersetzungen, Duas, Aufnahmen). Du kannst sie in der App unter „Offline &amp; Speicher“ jederzeit löschen.</li>
+    <li>Dein Standort, nur für Gebetszeiten, Qibla und den Hinweis auf heilige Orte. Er wird auf dem Gerät verarbeitet und nicht an uns gesendet. Ortsname und Ortssuche ermittelt das Betriebssystem (Apple bzw. Google).</li>
     <li>„Sure erkennen“ nutzt das Mikrofon nur, solange du es startest, über die Spracherkennung des Betriebssystems (Apple bzw. Google). Den Abgleich mit dem Quran macht die App auf dem Gerät; nichts davon geht an uns.</li>
+    <li>Erinnerungen und Mitteilungen (Gebetszeiten, Khatma) plant die App auf dem Gerät.</li>
   </ul>
   <h2>Quran- und Dua-Inhalte</h2>
-  <p>Texte, Übersetzungen und Dua-Aufnahmen kommen über unseren eigenen Server (Cloudflare Workers). Dabei wird technisch deine IP-Adresse verarbeitet; wir speichern keine Protokolle. Die Anbieter der Inhalte sehen nur unseren Server. Quran-Rezitationen lädt die App direkt von den Rezitationsanbietern (Quran.com, EveryAyah), die dabei deine IP-Adresse erhalten.</p>
+  <p>Texte, Aussprache, englische Übersetzungen und Dua-Aufnahmen kommen über unseren eigenen Server (Cloudflare Workers). Dabei wird technisch deine IP-Adresse verarbeitet; wir speichern keine Protokolle. Die Anbieter dieser Inhalte sehen nur unseren Server.</p>
+  <p>Einige Inhalte lädt die App direkt beim jeweiligen Anbieter. Dieser erhält dabei technisch deine IP-Adresse, aber keine weiteren Daten über dich:</p>
+  <ul>
+    <li>Quran-Rezitationen: EveryAyah (everyayah.com) und MP3Quran (mp3quran.net)</li>
+    <li>Wort-Zeiten zum Mitlesen und einzelne Wörter zum Anhören: Quran.com</li>
+    <li>Deutsche und französische Quran-Übersetzung: AlQuran Cloud (alquran.cloud)</li>
+  </ul>
   <h2>Gemeinsame Khatma</h2>
-  <p>Nur wenn du sie online stellst. Dafür nutzen wir Google Firebase (anonyme Anmeldung, Firestore). Gespeichert werden Name der Khatma, dein angegebener Lesername, ein optionales Bild und der Stand der Juz. Wer den Link hat, sieht diese Angaben. Du kannst die Khatma jederzeit löschen. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO. Google kann Daten auch in den USA verarbeiten (EU-Standardvertragsklauseln bzw. EU-US Data Privacy Framework).</p>
+  <p>Nur wenn du eine Khatma online stellst oder einer beitrittst. Dafür nutzen wir Google Firebase (anonyme Anmeldung, Firestore, Firebase App Check). Gespeichert werden: der Name der Khatma, die Lesernamen, die ihr selbst angebt, ein optionales Bild, der Stand der Juz, kurze Erinnerungen des Gastgebers und eine zufällige Kennung je Gerät (ohne Bezug zu Name, Telefonnummer oder E-Mail). Zum Schutz vor Missbrauch zählt der Server, wie viele Khatmas ein Gerät gleichzeitig online hat (höchstens drei).</p>
+  <p>Wer den Einladungslink hat, sieht diese Angaben, auch über die Webseite rifaq-noor.web.app. Der Gastgeber kann die Khatma jederzeit löschen; dann wird sie mit Bild vom Server entfernt. Ungenutzte Khatmas laufen nach 90 Tagen ohne Aktivität ab, vollendete nach 30 Tagen, und werden gelöscht.</p>
+  <p>Firebase App Check prüft bei Apple (App Attest) bzw. Google (Play Integrity), dass die Anfragen aus der echten Rifaq-Noor-App kommen. Dabei werden Geräte- und App-Merkmale an Apple bzw. Google übermittelt, keine Inhalte und keine Namen.</p>
+  <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Funktion) und lit. f (Schutz vor Missbrauch). Google kann Daten auch in den USA verarbeiten (EU-Standardvertragsklauseln bzw. EU-US Data Privacy Framework).</p>
   <h2>Testfassungen</h2>
-  <p>Bei TestFlight und beim offenen Test in Google Play verarbeiten Apple bzw. Google Angaben zu Installation, Abstürzen und Rückmeldungen, die du selbst sendest.</p>
+  <p>Bei TestFlight, beim Test in Google Play und bei Firebase App Distribution verarbeiten Apple bzw. Google Angaben zu Installation, Abstürzen und Rückmeldungen, die du selbst sendest, bei Firebase App Distribution auch deine E-Mail-Adresse für die Einladung.</p>
+  <h2>Diese Webseite</h2>
+  <p>Diese Seite liegt bei GitHub Pages, die Khatma-Webseite bei Firebase Hosting. Beim Aufruf verarbeiten GitHub bzw. Google technisch deine IP-Adresse. Wir setzen keine Cookies und kein Tracking.</p>
+  <h2>Kinder</h2>
+  <p>Rifaq Noor richtet sich nicht gezielt an Kinder unter 13 Jahren und erhebt wissentlich keine Daten von ihnen.</p>
   <h2>Deine Rechte</h2>
-  <p>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde (zum Beispiel der Landesbeauftragte für den Datenschutz Baden-Württemberg). Kontakt: <a href="mailto:rifaqnoor@proton.me">rifaqnoor@proton.me</a></p>
-  <p class="meta">Stand: 30. November 2026</p>
+  <p>Auskunft, Berichtigung, Löschung, Einschränkung, Datenübertragbarkeit, Widerspruch und Beschwerde bei einer Aufsichtsbehörde (zum Beispiel der Landesbeauftragte für den Datenschutz und die Informationsfreiheit Baden-Württemberg). Da wir dich nicht identifizieren können, nenne uns für eine Löschung bitte den Einladungslink der Khatma. Kontakt: <a href="mailto:rifaqnoor@proton.me">rifaqnoor@proton.me</a></p>
+  <h2>In short (English)</h2>
+  <p>Rifaq Noor needs no account, shows no ads and uses no analytics or tracking. Location, microphone and your settings stay on your device. Content is loaded via our own server (Cloudflare) and directly from EveryAyah, MP3Quran, Quran.com and AlQuran Cloud, which see your IP address. Shared Khatmas use Google Firebase (anonymous sign-in, Firestore, App Check) and store only the names you enter, an optional picture and the Juz status; the host can delete them at any time. Contact: <a href="mailto:rifaqnoor@proton.me">rifaqnoor@proton.me</a></p>
+  <p class="meta">Stand: 4. Dezember 2026</p>
 </main>
 </body>
 </html>
